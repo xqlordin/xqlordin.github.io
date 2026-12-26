@@ -1,13 +1,13 @@
 :root {
-  --bg: #14100b;
-  --bg-soft: #1b1610;
-  --card: #201912;
-  --border: #3a2d1e;
-  --text: #f6efe4;
-  --muted: #c2b39d;
-  --accent: #f2a93b;
-  --accent-soft: rgba(242, 169, 59, 0.12);
-  --accent-strong: #ffc163;
+  --bg: #0b1220;
+  --bg-soft: #111a2b;
+  --card: #131d30;
+  --border: #24324a;
+  --text: #eaf1fb;
+  --muted: #a9b8cf;
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.12);
+  --accent-strong: #7fb0ff;
   --radius: 16px;
   --maxw: 980px;
 }
@@ -24,7 +24,7 @@ body {
   margin: 0;
   font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   background:
-    radial-gradient(1100px 520px at 50% -12%, rgba(242, 169, 59, 0.17), transparent 62%),
+    radial-gradient(1100px 520px at 50% -12%, rgba(59, 130, 246, 0.17), transparent 62%),
     var(--bg);
   color: var(--text);
   line-height: 1.68;
@@ -36,7 +36,7 @@ a {
 }
 
 a:hover {
-  color: #ffd58f;
+  color: #a9c8ff;
 }
 
 .wrap {
@@ -51,7 +51,7 @@ header.site {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(20, 16, 11, 0.85);
+  background: rgba(11, 18, 32, 0.85);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
@@ -82,10 +82,10 @@ header.site .wrap {
   height: 34px;
   display: grid;
   place-items: center;
-  background: linear-gradient(145deg, #f7b955, #d98a1f);
+  background: linear-gradient(145deg, #5b9bff, #2563eb);
   border-radius: 10px;
   font-size: 1.05rem;
-  box-shadow: 0 4px 14px rgba(242, 169, 59, 0.35);
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);
 }
 
 nav.main {
@@ -109,7 +109,7 @@ nav.main a:hover {
 }
 
 nav.main a.active {
-  color: #1b1409;
+  color: #ffffff;
   background: var(--accent);
   font-weight: 700;
 }
@@ -128,7 +128,7 @@ nav.main a.active {
   font-size: 0.85rem;
   color: var(--accent-strong);
   background: var(--accent-soft);
-  border: 1px solid rgba(242, 169, 59, 0.3);
+  border: 1px solid rgba(59, 130, 246, 0.35);
   padding: 6px 14px;
   border-radius: 999px;
   font-weight: 600;
@@ -177,13 +177,13 @@ nav.main a.active {
 }
 
 .btn.primary {
-  background: linear-gradient(145deg, #f7b955, #e09324);
-  color: #1b1409;
-  box-shadow: 0 8px 24px rgba(242, 169, 59, 0.28);
+  background: linear-gradient(145deg, #5b9bff, #2563eb);
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.28);
 }
 
 .btn.primary:hover {
-  color: #1b1409;
+  color: #ffffff;
 }
 
 .btn.ghost {
@@ -407,7 +407,7 @@ main.legal {
 
 .doc p,
 .doc li {
-  color: #e7dccb;
+  color: #dbe5f3;
   font-size: 0.96rem;
 }
 
@@ -436,12 +436,12 @@ main.legal {
 
 .en p,
 .en li {
-  color: #d9d2c6;
+  color: #cbd6e6;
 }
 
 .callout {
   background: var(--accent-soft);
-  border: 1px solid rgba(242, 169, 59, 0.3);
+  border: 1px solid rgba(59, 130, 246, 0.35);
   border-radius: 12px;
   padding: 14px 18px;
   margin: 18px 0;

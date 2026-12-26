@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kullanım Koşulları — Ekmek</title>
-  <meta name="description" content="Ekmek Discord botunun kullanım koşulları (Türkçe ve İngilizce).">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍞</text></svg>">
+  <title>Kullanım Koşulları — Güvenlik</title>
+  <meta name="description" content="Güvenlik Discord botunun kullanım koşulları (Türkçe ve İngilizce).">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="index.html"><span class="logo">🍞</span> Ekmek</a>
+      <a class="brand" href="index.html"><span class="logo">🛡️</span> Güvenlik</a>
       <nav class="main" aria-label="Ana menü">
         <a href="index.html">Ana Sayfa</a>
         <a class="active" href="terms.html">Kullanım Koşulları</a>
         <a href="privacy.html">Gizlilik Politikası</a>
-        <a href="https://discord.gg/FmKmzZBXz2" target="_blank" rel="noopener">Destek Sunucusu</a>
+        <a href="https://discord.gg/r9n9hNdJgV" target="_blank" rel="noopener">Destek Sunucusu</a>
       </nav>
     </div>
   </header>
@@ -26,7 +26,7 @@
       <article class="doc">
         <div class="crumbs"><a href="index.html">← Ana Sayfa</a> / Kullanım Koşulları</div>
         <h1>Kullanım Koşulları</h1>
-        <p class="updated">Son güncelleme: 26 Aralık 2026 • Geçerli sürüm: 1.0</p>
+        <p class="updated">Son güncelleme: 27 Aralık 2026 • Geçerli sürüm: 2.0</p>
 
         <div class="lang-jump" aria-label="Dil seçimi">
           <a href="#tr">Türkçe</a>
@@ -40,8 +40,8 @@
             <li><a href="#tr-tanim">Hizmetin Tanımı</a></li>
             <li><a href="#tr-kullanim">Uygun Kullanım</a></li>
             <li><a href="#tr-yonetici">Sunucu Yöneticilerinin Sorumlulukları</a></li>
-            <li><a href="#tr-ekonomi">Sanal Ekonomi ve Öğeler</a></li>
-            <li><a href="#tr-muzik">Müzik ve Üçüncü Taraf İçerikler</a></li>
+            <li><a href="#tr-otomatik">Otomatik İşlemler ve Cezalar</a></li>
+            <li><a href="#tr-kayitlar">Veriler ve Kayıtlar</a></li>
             <li><a href="#tr-fesih">Hizmetin Değiştirilmesi ve Fesih</a></li>
             <li><a href="#tr-sorumluluk">Sorumluluğun Sınırlandırılması</a></li>
             <li><a href="#tr-degisiklik">Değişiklikler</a></li>
@@ -52,16 +52,16 @@
         <section id="tr">
           <h2 id="tr-kabul">1. Kabul</h2>
           <p>
-            Ekmek botunu ("Bot") bir Discord sunucusuna ekleyerek, davet ederek veya komutlarını kullanarak
+            Güvenlik botunu ("Bot") bir Discord sunucusuna ekleyerek, davet ederek veya komutlarını kullanarak
             bu Kullanım Koşulları'nı ve <a href="https://discord.com/terms" target="_blank" rel="noopener">Discord Hizmet Şartları</a>'nı
             kabul etmiş olursunuz. Bu koşulları kabul etmiyorsanız Bot'u kullanmayın.
           </p>
 
           <h2 id="tr-tanim">2. Hizmetin Tanımı</h2>
           <p>
-            Ekmek; Discord sunucuları için moderasyon, güvenlik, ekonomi, seviye, müzik, eğlence, otomasyon ve
-            sunucu yönetimi gibi özellikler sunan <strong>ücretsiz</strong> bir bottur. Hizmet "olduğu gibi"
-            ve "mevcut olduğu şekilde" sunulur. Kesintisiz, hatasız veya kesin bir sonuç garanti etmeyiz;
+            Güvenlik; Discord sunucuları için güvenlik korumaları, otomatik moderasyon, doğrulama, destek talepleri,
+            moderasyon kayıtları ve sunucu yönetimi özellikleri sunan <strong>ücretsiz</strong> bir bottur. Hizmet
+            "olduğu gibi" ve "mevcut olduğu şekilde" sunulur. Kesintisiz, hatasız veya kesin bir sonuç garanti etmeyiz;
             özellikler önceden bildirim yapılmaksızın değiştirilebilir, kısıtlanabilir veya durdurulabilir.
           </p>
 
@@ -84,19 +84,27 @@
             kullanımından sunucu yöneticileri sorumludur. Bot'u yalnızca gerekli izinlerle eklemenizi ve
             yetkili rollerini dikkatli yapılandırmanızı öneririz.
           </p>
-
-          <h2 id="tr-ekonomi">5. Sanal Ekonomi ve Öğeler</h2>
           <p>
-            Bot içindeki para, eşya, seviye, rep ve benzeri sanal öğelerin <strong>gerçek para karşılığı yoktur</strong>;
-            gerçek parayla satın alınamaz, satılamaz veya devredilemez. Bu öğeler oyunlaştırma amaçlıdır;
-            kötüye kullanım, hata istismarı veya dengesizlik tespitinde değerleri sıfırlanabilir ya da geri alınabilir.
+            Bot, açtığınız korumalara göre sunucuda kendiliğinden işlem yapar. Botun rolünü yönetmesini istediğiniz
+            rollerin üzerine taşımanız, beyaz listeyi doğru ayarlamanız ve log kanallarını seçmeniz gerekir.
           </p>
 
-          <h2 id="tr-muzik">6. Müzik ve Üçüncü Taraf İçerikler</h2>
+          <h2 id="tr-otomatik">5. Otomatik İşlemler ve Cezalar</h2>
           <p>
-            Müzik özelliği üçüncü taraf akış altyapıları (Lavalink düğümleri) ve kaynakları (ör. YouTube, SoundCloud)
-            üzerinden çalışır. Bu hizmetlerin erişilebilirliği veya sürekliliği garanti edilmez. Çalınan içeriklerle
-            ilgili telif haklarına uymak kullanıcının ve sunucu yöneticilerinin sorumluluğundadır.
+            Sunucu yöneticilerinin açtığı korumalara göre Bot; üyelere kendiliğinden uyarı, zaman aşımı, atma veya
+            yasaklama uygulayabilir, kanalları kilitleyebilir, verilen yetkileri geri alabilir ve silinen kanal ile
+            rolleri yeniden oluşturabilir. Bu işlemler sunucuda yapılan ayarlara göre gerçekleşir.
+          </p>
+          <p>
+            Yasaklanan üyeler, Bot'un gönderdiği itiraz davetiyle itiraz edebilir. İtirazlar sunucu yetkililerinin
+            belirlediği kanala düşer ve yetkililerin kararına göre sonuçlanır.
+          </p>
+
+          <h2 id="tr-kayitlar">6. Veriler ve Kayıtlar</h2>
+          <p>
+            Bot; sunucu ayarlarını, moderasyon kayıtlarını, destek taleplerini, itirazları ve dil tercihlerini kendi
+            barındırma sunucusunda saklar. Hangi verilerin işlendiği, nerede tutulduğu ve nasıl silindiği
+            <a href="privacy.html">Gizlilik Politikası</a>'nda anlatılır.
           </p>
 
           <h2 id="tr-fesih">7. Hizmetin Değiştirilmesi ve Fesih</h2>
@@ -120,7 +128,7 @@
 
           <h2 id="tr-iletisim">10. İletişim</h2>
           <p>
-            Sorularınız için <a href="https://discord.gg/FmKmzZBXz2" target="_blank" rel="noopener">destek sunucumuza</a>
+            Sorularınız için <a href="https://discord.gg/r9n9hNdJgV" target="_blank" rel="noopener">destek sunucumuza</a>
             katılabilir veya geliştiriciyle <a href="https://github.com/xqlordin" target="_blank" rel="noopener">GitHub</a>
             üzerinden iletişime geçebilirsiniz.
           </p>
@@ -130,21 +138,21 @@
 
         <section id="en" class="en" lang="en">
           <h2>Terms of Service (English)</h2>
-          <p class="updated">Last updated: December 26, 2026 • Version 1.0</p>
+          <p class="updated">Last updated: December 27, 2026 • Version 2.0</p>
 
           <h2 id="en-acceptance">1. Acceptance</h2>
           <p>
-            By adding, inviting, or using the Ekmek bot ("Bot") on a Discord server, you agree to these Terms of
+            By adding, inviting, or using the Güvenlik bot ("Bot") on a Discord server, you agree to these Terms of
             Service and to the <a href="https://discord.com/terms" target="_blank" rel="noopener">Discord Terms of Service</a>.
             If you do not agree, do not use the Bot.
           </p>
 
           <h2 id="en-service">2. The Service</h2>
           <p>
-            Ekmek is a <strong>free</strong> Discord bot offering moderation, security, economy, leveling, music,
-            fun, automation and server-management features. The service is provided "as is" and "as available",
-            without any guarantee of being uninterrupted, error-free or resulting in a particular outcome.
-            Features may be changed, limited or discontinued at any time without notice.
+            Güvenlik is a <strong>free</strong> Discord bot offering security protections, automated moderation,
+            verification, support tickets, moderation records and server-management features. The service is provided
+            "as is" and "as available", without any guarantee of being uninterrupted, error-free or resulting in a
+            particular outcome. Features may be changed, limited or discontinued at any time without notice.
           </p>
 
           <h2 id="en-usage">3. Acceptable Use</h2>
@@ -163,19 +171,27 @@
             Server administrators are responsible for the permissions they grant, the configuration they apply, and
             how the Bot is used in their server. Only grant the permissions the Bot needs and configure staff roles carefully.
           </p>
-
-          <h2 id="en-economy">5. Virtual Economy and Items</h2>
           <p>
-            In-bot currency, items, levels, reputation and similar virtual items have <strong>no real-world monetary value</strong>
-            and cannot be bought, sold or transferred for real money. They are for entertainment only and may be reset or
-            reverted if abuse, bug exploitation or imbalance is detected.
+            The Bot acts on its own according to the protections you enable. Place the Bot's role above the roles it
+            should manage, set up the whitelist correctly and pick your log channels.
           </p>
 
-          <h2 id="en-music">6. Music and Third-Party Content</h2>
+          <h2 id="en-automated">5. Automated Actions and Punishments</h2>
           <p>
-            Music features rely on third-party streaming infrastructure (Lavalink nodes) and sources (e.g. YouTube,
-            SoundCloud). Availability and continuity of these services are not guaranteed. Complying with copyright
-            rules for streamed content is the responsibility of users and server administrators.
+            Depending on the protections enabled by server administrators, the Bot may automatically warn, time out,
+            kick or ban members, lock channels, revert granted permissions and recreate deleted channels and roles.
+            These actions follow the settings configured on the server.
+          </p>
+          <p>
+            Banned members can appeal through the appeal invitation the Bot sends. Appeals are delivered to the channel
+            chosen by server staff and are decided by them.
+          </p>
+
+          <h2 id="en-records">6. Data and Records</h2>
+          <p>
+            The Bot stores server settings, moderation records, support tickets, appeals and language preferences on its
+            own hosting server. What is processed, where it is kept and how it is deleted is described in the
+            <a href="privacy.html">Privacy Policy</a>.
           </p>
 
           <h2 id="en-termination">7. Changes and Termination</h2>
@@ -199,7 +215,7 @@
 
           <h2 id="en-contact">10. Contact</h2>
           <p>
-            For questions, join our <a href="https://discord.gg/FmKmzZBXz2" target="_blank" rel="noopener">support server</a>
+            For questions, join our <a href="https://discord.gg/r9n9hNdJgV" target="_blank" rel="noopener">support server</a>
             or reach the developer on <a href="https://github.com/xqlordin" target="_blank" rel="noopener">GitHub</a>.
           </p>
         </section>
@@ -209,12 +225,12 @@
 
   <footer class="site">
     <div class="wrap">
-      <span>© 2026 Ekmek • Dotbhai tarafından geliştirildi</span>
+      <span>© 2026 Güvenlik • Dotbhai tarafından geliştirildi</span>
       <nav aria-label="Alt menü">
         <a href="index.html">Ana Sayfa</a>
         <a href="terms.html">Kullanım Koşulları</a>
         <a href="privacy.html">Gizlilik Politikası</a>
-        <a href="https://discord.gg/FmKmzZBXz2" target="_blank" rel="noopener">Destek</a>
+        <a href="https://discord.gg/r9n9hNdJgV" target="_blank" rel="noopener">Destek</a>
       </nav>
     </div>
   </footer>

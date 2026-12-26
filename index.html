@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ekmek — Türkçe Discord Botu</title>
-  <meta name="description" content="Ekmek; moderasyon, güvenlik, ekonomi, seviye, müzik, eğlence ve sunucu yönetimini tek botta toplayan, tamamen Türkçe bir Discord botudur.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍞</text></svg>">
+  <title>Güvenlik — Discord Sunucu Güvenlik Botu</title>
+  <meta name="description" content="Güvenlik; anti-nuke, anti-raid, otomatik moderasyon, doğrulama, destek talepleri ve moderasyon kayıtlarını tek botta toplayan, Türkçe ve İngilizce çalışan bir Discord botudur.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="index.html"><span class="logo">🍞</span> Ekmek</a>
+      <a class="brand" href="index.html"><span class="logo">🛡️</span> Güvenlik</a>
       <nav class="main" aria-label="Ana menü">
         <a class="active" href="index.html">Ana Sayfa</a>
         <a href="terms.html">Kullanım Koşulları</a>
         <a href="privacy.html">Gizlilik Politikası</a>
-        <a href="https://discord.gg/FmKmzZBXz2" target="_blank" rel="noopener">Destek Sunucusu</a>
+        <a href="https://discord.gg/r9n9hNdJgV" target="_blank" rel="noopener">Destek Sunucusu</a>
       </nav>
     </div>
   </header>
@@ -24,26 +24,26 @@
   <main>
     <section class="hero">
       <div class="wrap">
-        <span class="badge">🍞 Tamamen Türkçe Discord botu</span>
-        <h1>Sunucunun sofrasına <span>taze bir bot</span></h1>
+        <span class="badge">🛡️ Türkçe ve İngilizce Discord güvenlik botu</span>
+        <h1>Sunucunu <span>koru</span>, yönetimi tek panelden yap</h1>
         <p class="lead">
-          Ekmek; moderasyon, güvenlik, ekonomi, seviye, müzik, eğlence ve sunucu yönetimini
-          tek botta toplar. 200'den fazla komut, on kategori ve sunucu bazında ayarlanabilir sistemler.
+          Güvenlik; anti-nuke, anti-raid, otomatik moderasyon, doğrulama, destek talepleri ve moderasyon
+          kayıtlarını tek botta toplar. 22 komut, hepsi hem slash hem <code>??</code> önekiyle çalışır.
         </p>
         <div class="cta-row">
-          <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1373412027535589407&permissions=1100991425782&scope=bot%20applications.commands" target="_blank" rel="noopener">🍞 Beni Davet Et</a>
-          <a class="btn ghost" href="https://discord.gg/FmKmzZBXz2" target="_blank" rel="noopener">💬 Destek Sunucusu</a>
+          <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1373412027535589407&permissions=1100451409078&scope=bot%20applications.commands" target="_blank" rel="noopener">🛡️ Beni Davet Et</a>
+          <a class="btn ghost" href="https://discord.gg/r9n9hNdJgV" target="_blank" rel="noopener">💬 Destek Sunucusu</a>
         </div>
         <p class="fineprint">
           Davet bağlantısı yalnızca komutların ihtiyaç duyduğu izinleri ister; Yönetici izni istemez.
-          Tüm komutlar için <code>e!yardım</code> yazman yeterli.
+          Tüm komutlar için <code>??yardım</code> yazman yeterli.
         </p>
 
         <div class="stats">
-          <div class="stat"><strong>200+</strong><span>komut</span></div>
-          <div class="stat"><strong>10</strong><span>kategori</span></div>
-          <div class="stat"><strong>e!</strong><span>önek + slash</span></div>
-          <div class="stat"><strong>%100</strong><span>Türkçe</span></div>
+          <div class="stat"><strong>22</strong><span>komut</span></div>
+          <div class="stat"><strong>5</strong><span>kategori</span></div>
+          <div class="stat"><strong>??</strong><span>önek + slash</span></div>
+          <div class="stat"><strong>TR + EN</strong><span>dil desteği</span></div>
         </div>
       </div>
     </section>
@@ -55,43 +55,48 @@
         <div class="grid">
           <div class="card">
             <div class="emoji">🛡️</div>
-            <h3>Moderasyon</h3>
-            <p>Silme, atma, yasaklama, susturma, karantina, uyarı, rol yönetimi, duyuru ve embed komutları.</p>
+            <h3>Anti-nuke</h3>
+            <p>Kısa sürede toplu kanal ve rol silme, ban ve kick işlemlerini yakalar; yapanın yetkilerini alır, silinen kanal ve rolleri geri oluşturur.</p>
           </div>
           <div class="card">
-            <div class="emoji">🔐</div>
-            <h3>Güvenlik</h3>
-            <p>Kelime, spam, reklam, dosya, hesap, bot ve nuke koruması; anti-raid ve denetim araçları.</p>
+            <div class="emoji">🚨</div>
+            <h3>Anti-raid</h3>
+            <p>Kısa sürede toplu katılım olunca sunucuyu kilitler, süre sonunda kendiliğinden açılır. İstersen gelenleri atar ya da yalnızca alarm verir.</p>
           </div>
           <div class="card">
-            <div class="emoji">💰</div>
-            <h3>Ekonomi</h3>
-            <p>Cüzdan, banka, günlük seri, market, kasalar, görevler, loncalar, soygun ve haftalık ödüller.</p>
+            <div class="emoji">🧹</div>
+            <h3>Otomatik moderasyon</h3>
+            <p>Spam, etiket spamı, @everyone, davet ve reklam, bağlantı, yasaklı kelime, sahte Nitro ve zararlı dosyaları yakalar; siler, uyarır, susturur, atar ya da yasaklar.</p>
           </div>
           <div class="card">
-            <div class="emoji">📈</div>
-            <h3>Seviye &amp; Profil</h3>
-            <p>XP sistemi, seviye kartları, sıralamalar, rep, doğum günü ve takvim hatırlatıcıları.</p>
+            <div class="emoji">✅</div>
+            <h3>Doğrulama</h3>
+            <p>Doğrulama kanalına buton gönderir. Basan üyeye seçtiğin rolü verir, istersen seçtiğin ikinci bir rolü üyeden alır.</p>
           </div>
           <div class="card">
-            <div class="emoji">🎵</div>
-            <h3>Müzik</h3>
-            <p>Şarkı arama, YouTube/SoundCloud akışı, sıra, döngü, şarkı sözleri ve DJ yönetimi.</p>
+            <div class="emoji">🎫</div>
+            <h3>Destek talepleri</h3>
+            <p>Panelden tür seçilir, açıklama yazılır ve özel kanal açılır. Kanalda talebi kapatma ve yetkili çağırma butonları vardır.</p>
           </div>
           <div class="card">
-            <div class="emoji">🏠</div>
-            <h3>Sunucu Yönetimi</h3>
-            <p>Karşılama/ayrılma, destek talepleri, öneri, itiraf, davet takibi, çekiliş, boost ve yedekleme.</p>
+            <div class="emoji">⚖️</div>
+            <h3>Moderasyon ve sicil</h3>
+            <p>Uyarı, susturma, atma, geçici ve kalıcı ban, karantina, not. Her işlem sicilde ve log kanalında tutulur; uyarı eşiğine ulaşınca ceza kendiliğinden uygulanır.</p>
           </div>
           <div class="card">
-            <div class="emoji">⚙️</div>
-            <h3>Otomatik Sistemler</h3>
-            <p>Oto-rol, oto-cevap, sayım, yıldız tablosu, geçici ses odaları ve zamanlanmış duyurular.</p>
+            <div class="emoji">🔒</div>
+            <h3>Acil durum</h3>
+            <p>Tüm kanalları kilitler, yeni davetleri engeller. Kapatınca kanal izinleri eski hâline döner.</p>
           </div>
           <div class="card">
-            <div class="emoji">🎮</div>
-            <h3>Eğlence</h3>
-            <p>Zar, çark, bahis oyunları, aşk ölçer, bilgi yarışması, şifreler ve daha fazlası.</p>
+            <div class="emoji">🌐</div>
+            <h3>Türkçe + İngilizce</h3>
+            <p>Komut cevapları, destek kanalı ve ceza bildirimleri kişinin kendi dilinde; paneller ve loglar sunucu dilinde.</p>
+          </div>
+          <div class="card">
+            <div class="emoji">🧭</div>
+            <h3>Kurulum sihirbazı</h3>
+            <p>Korumaları, log kanallarını, doğrulamayı, karantina rolünü, otorolü ve karşılama mesajını adım adım ayarlar. <code>??tara</code> ile sunucuyu tarar.</p>
           </div>
         </div>
       </div>
@@ -100,7 +105,7 @@
     <section class="block">
       <div class="wrap">
         <h2>Yasal</h2>
-        <p class="sub">Ekmek'i kullanmadan önce aşağıdaki sayfalara göz atabilirsin.</p>
+        <p class="sub">Güvenlik'i kullanmadan önce aşağıdaki sayfalara göz atabilirsin.</p>
         <div class="legal-links">
           <a class="card link" href="terms.html">
             <h3>📜 Kullanım Koşulları</h3>
@@ -117,11 +122,11 @@
 
   <footer class="site">
     <div class="wrap">
-      <span>© 2026 Ekmek • Dotbhai tarafından geliştirildi</span>
+      <span>© 2026 Güvenlik • Dotbhai tarafından geliştirildi</span>
       <nav aria-label="Alt menü">
         <a href="terms.html">Kullanım Koşulları</a>
         <a href="privacy.html">Gizlilik Politikası</a>
-        <a href="https://discord.gg/FmKmzZBXz2" target="_blank" rel="noopener">Destek</a>
+        <a href="https://discord.gg/r9n9hNdJgV" target="_blank" rel="noopener">Destek</a>
       </nav>
     </div>
   </footer>
